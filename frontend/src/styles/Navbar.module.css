@@ -1,0 +1,70 @@
+.navbar {
+  background-color: rgb(130, 52, 219); /* navbar color */
+  padding: 16px 20px; /* increased padding for height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  height: 95px; /* increased height */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+ /* added background color */
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 100px;
+}
+
+.navLinks {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navLink:hover {
+  color: #d1e7ff;
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  background-color: #ff6b6b; /* changed button color */
+  color: white;
+  border: none;
+  padding: 8px 14px; /* increased padding */
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.logoutBtn:hover {
+  background-color: #cc0000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoImg {
+  height: 120px; /* adjust size as needed */
+  width: auto;
+  border-radius: 150px; /* optional */
+  margin-right: 2px;
+}
+.logoutImg:hover {
+  background-color: gray;
+}

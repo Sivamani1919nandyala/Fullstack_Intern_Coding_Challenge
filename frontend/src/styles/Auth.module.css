@@ -1,0 +1,93 @@
+/* Full page gradient background */
+.authContainer {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #2edf78, #e85e63);
+  font-family: Arial, sans-serif;
+}
+
+/* White card for the form */
+.authCard {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title */
+.authTitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Tab buttons container */
+.tabButtons {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+/* Tab button */
+.tabButton {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: #f0f0f0;
+  color: #333;
+  transition: background 0.3s ease;
+}
+
+/* Active tab */
+.active {
+  background: linear-gradient(to right, #b312aa, #ff6bcb);
+  color: white;
+}
+
+/* Input fields */
+.authInput {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Submit button */
+.authButton {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to right, #b312aa, #ff6bcb);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.authButton:hover {
+  opacity: 0.9;
+}
+
+/* Bottom text */
+.bottomText {
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.bottomText a {
+  color: #b312aa;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.bottomText a:hover {
+  text-decoration: underline;
+}

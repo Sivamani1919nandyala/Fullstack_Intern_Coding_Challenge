@@ -1,0 +1,202 @@
+/* .container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-top: 25px;
+  color: #444;
+}
+
+.searchBox {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  width: 250px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.table th {
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 10px;
+  text-align: left;
+}
+
+.table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.button {
+  background-color: #007bff;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+.inputSmall {
+  width: 50px;
+  padding: 4px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+} */
+
+
+/* Page wrapper */
+.page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background:linear-gradient(to right, #2edf78, #e85e63);
+}
+
+/* Headings */
+h1, h2 {
+  color: #222;
+  text-align: center;
+}
+.a {
+   display: flex;           /* make it a flex container */
+  justify-content: center; /* center horizontally */
+  margin-bottom: 20px;
+}
+
+/* Stats row */
+.statsTable {
+  width: 50%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  font-weight: bold;
+  background: #fff;
+  text-align: center;
+  align-content: center;
+
+}
+
+.statsTable th,
+.statsTable td {
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+}
+
+.statsTable th {
+  background: #f5f5f5;
+}
+
+
+/* Form grid for two inputs per row */
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 inputs per row */
+  gap: 16px; /* space between inputs */
+  margin-bottom: 16px;
+  align-content: center;
+}
+
+/* Form fields */
+.input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  width: 75%; /* fill grid column */
+  background: #fff;
+  margin-bottom: 0; /* handled by grid gap */
+  gap: 2px;
+
+}
+.select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 39%;
+  margin-bottom: 20px; /* add space below select */
+}
+
+
+.input:focus, .select:focus {
+  border-color: #7b2ff7;
+  box-shadow: 0 0 4px rgba(123, 47, 247, 0.3);
+}
+.btnContainer {
+  text-align: center; /* center the button horizontally */
+  margin-top: 10px;   /* extra space if needed */
+}
+/* Primary button */
+.btnPrimary {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+  width: max-content;
+  gap: 2px;
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Secondary/Search button */
+.btnSecondary {
+  background: #f1f1f5;
+  color: #333;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.btnSecondary:hover {
+  background: #e4e4ea;
+}
+
+/* Tables */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: white;
+}
+
+.table th, .table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.table th {
+  background: #f5f5f5;
+}
+.searchContainer {
+  display: flex;
+  gap: 10px; /* space between input and button */
+  margin-bottom: 16px; /* optional spacing from other elements */
+}
